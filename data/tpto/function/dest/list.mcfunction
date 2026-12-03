@@ -1,0 +1,2 @@
+# Prints one clickable line to @s. tpto:labels holds {empty:""}, so destinations whose label is empty are skipped.
+$execute unless data storage tpto:labels {empty:"$(label)"} run tellraw @s {"text":"    /trigger tpto_$(id) - $(label)","color":"white","click_event":{"action":"run_command","command":"/trigger tpto_$(id)"},"hover_event":{"action":"show_text","value":"Click to teleport to $(label)"}}
