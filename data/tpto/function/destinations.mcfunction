@@ -21,6 +21,7 @@ $function tpto:dest/$(action) {id:"om",dim:"minecraft:overworld",pos:"-719 52 22
 $function tpto:dest/$(action) {id:"om2",dim:"minecraft:overworld",pos:"-269 52 2654",name:"Ocean Monument (second)",label:""}
 $function tpto:dest/$(action) {id:"rf",dim:"minecraft:overworld",pos:"-599 189 1572",name:"raid farm",label:"raid farm"}
 $function tpto:dest/$(action) {id:"sb",dim:"minecraft:overworld",pos:"-84 152 269",name:"spawn base",label:"spawn base"}
+$function tpto:dest/$(action) {id:"sc",dim:"minecraft:overworld",pos:"1014 27 2497",name:"Sulfur Cave",label:"Sulfur Cave"}
 $function tpto:dest/$(action) {id:"th",dim:"minecraft:overworld",pos:"-648 132 1347",name:"Treehouse",label:""}
 $function tpto:dest/$(action) {id:"tm",dim:"minecraft:overworld",pos:"-10931 116 9309",name:"The Mansion",label:"The Mansion"}
 $function tpto:dest/$(action) {id:"vb",dim:"minecraft:overworld",pos:"-886 62 1261",name:"village base",label:"village base"}
