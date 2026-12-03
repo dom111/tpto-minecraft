@@ -1,0 +1,22 @@
+scoreboard objectives add tpto_vb trigger
+scoreboard objectives add tpto_sb trigger
+scoreboard objectives add tpto_gf trigger
+scoreboard objectives add tpto_ep trigger
+scoreboard objectives add tpto_wd trigger
+scoreboard objectives add tpto_iz trigger
+scoreboard objectives add tpto_bf trigger
+scoreboard objectives add tpto_rf trigger
+scoreboard objectives add tpto_mf trigger
+scoreboard objectives add tpto_gh trigger
+scoreboard objectives add tpto_nr trigger
+scoreboard objectives add tpto_th trigger
+scoreboard objectives add tpto_wt trigger
+scoreboard objectives add tpto_ab trigger
+scoreboard objectives add tpto_lc trigger
+scoreboard objectives add tpto_wm trigger
+scoreboard objectives add tpto_wm2 trigger
+scoreboard objectives add tpto_dm trigger
+scoreboard objectives add tpto_om trigger
+scoreboard objectives add tpto_om2 trigger
+scoreboard objectives add tpto_tm trigger
+
